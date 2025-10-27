@@ -1,8 +1,8 @@
 @extends('layouts.app')
 
 @section('content')
-    <!-- Hero Section -->
-    <section class="section-dark" style="padding: 150px 0 100px;">
+    <!-- Hero Section dengan background gambar lokal dan tema hitam-emas -->
+    <section class="hero-section" style="background: var(--gradient-hero), url('{{ asset('image/epson/epson8.jpg') }}'); background-size: cover; background-position: center; background-attachment: fixed; padding: 150px 0 100px;">
         <div class="container">
             <div class="text-center">
                 <h1 class="hero-title fade-in-up">ACARA UTAMA</h1>
@@ -12,304 +12,86 @@
     </section>
 
     <!-- Featured Events Section -->
-    <section class="section">
-        <div class="container">
-            <div class="text-center mb-5">
-                <h2 class="section-title">FEATURED EVENTS</h2>
-                <p class="lead" style="color: #e0e0e0;">Acara-acara unggulan yang menjadi bukti kualitas dan pengalaman kami</p>
-            </div>
-
-            <!-- Main Featured Event -->
-            <div class="row mb-5">
-                <div class="col-lg-12">
-                    <div class="service-card p-0 overflow-hidden card-gold">
-                        <div class="row g-0">
-                            <div class="col-md-6 position-relative">
-                                <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80" 
-                                     class="img-fluid h-100" alt="INDOSEC 2024" style="object-fit: cover; min-height: 400px;">
-                                <div class="position-absolute top-0 start-0 bg-dark text-white px-3 py-2 m-3 rounded gold-border">
-                                    <small class="gold-accent">FEATURED</small>
-                                </div>
-                                <div class="position-absolute bottom-0 start-0 end-0 bg-dark bg-opacity-75 text-white p-3">
-                                    <h4 class="mb-1 gold-accent">INDOSEC 2024</h4>
-                                    <p class="mb-0 text-light">Indonesia Security Summit & Expo</p>
-                                </div>
-                            </div>
-                            <div class="col-md-6">
-                                <div class="p-4 p-lg-5 h-100 d-flex flex-column justify-content-center">
-                                    <span class="badge gold-bg gold-border gold-accent mb-2 align-self-start">CONFEX</span>
-                                    <h3 class="mb-3 gold-accent">INDOSEC 2024</h3>
-                                    <p class="mb-4 text-light">Indonesia Security Summit & Expo di JCC Senayan - Acara keamanan siber terbesar di Indonesia yang menghadirkan para ahli dan praktisi keamanan digital.</p>
-                                    <div class="row mb-4">
-                                        <div class="col-6">
-                                            <small class="gold-accent">📍 Lokasi</small>
-                                            <p class="mb-0 text-light"><strong>JCC Senayan, Jakarta</strong></p>
-                                        </div>
-                                        <div class="col-6">
-                                            <small class="gold-accent">📅 Tanggal</small>
-                                            <p class="mb-0 text-light"><strong>Mei 2024</strong></p>
-                                        </div>
-                                    </div>
-                                    <div class="row mb-4">
-                                        <div class="col-6">
-                                            <small class="gold-accent">👥 Peserta</small>
-                                            <p class="mb-0 text-light"><strong>5,000+</strong></p>
-                                        </div>
-                                        <div class="col-6">
-                                            <small class="gold-accent">🏢 Exhibitor</small>
-                                            <p class="mb-0 text-light"><strong>150+</strong></p>
-                                        </div>
-                                    </div>
-                                    <div class="mt-auto">
-                                        <a href="#" class="btn btn-primary-custom me-2">Lihat Detail Acara</a>
-                                        <a href="#" class="btn btn-outline-custom">
-                                            <i class="fas fa-images me-1"></i>Galeri
-                                        </a>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Other Featured Events -->
-            <div class="row">
-                <div class="col-md-4 mb-4">
-                    <div class="service-card h-100 card-gold">
-                        <div class="position-relative">
-                            <img src="https://images.unsplash.com/photo-1559136555-9303baea8ebd?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80" 
-                                 class="card-img-top" alt="DeepSeek Conference" style="height: 200px; object-fit: cover;">
-                            <div class="position-absolute top-0 end-0 bg-dark text-white px-2 py-1 m-2 rounded gold-border">
-                                <small class="gold-accent">TECH</small>
-                            </div>
-                        </div>
-                        <div class="card-body">
-                            <span class="badge gold-bg gold-border gold-accent mb-2">CONFEX</span>
-                            <h5 class="card-title gold-accent">DeepSeek | 深度求索</h5>
-                            <p class="card-text text-light">Konferensi AI dan teknologi machine learning terdepan dengan pembicara internasional.</p>
-                            <div class="d-flex justify-content-between align-items-center">
-                                <small class="text-light">Jakarta Convention Center</small>
-                                <a href="#" class="btn btn-sm btn-outline-custom">Detail</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-md-4 mb-4">
-                    <div class="service-card h-100 card-gold">
-                        <div class="position-relative">
-                            <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80" 
-                                 class="card-img-top" alt="Proteikan Deakin" style="height: 200px; object-fit: cover;">
-                            <div class="position-absolute top-0 end-0 bg-dark text-white px-2 py-1 m-2 rounded gold-border">
-                                <small class="gold-accent">EDUCATION</small>
-                            </div>
-                        </div>
-                        <div class="card-body">
-                            <span class="badge gold-bg gold-border gold-accent mb-2">FESTIVAL</span>
-                            <h5 class="card-title gold-accent">Proteikan Deakin World</h5>
-                            <p class="card-text text-light">Festival edukasi dan inovasi dengan workshop dan exhibitor dari berbagai universitas ternama.</p>
-                            <div class="d-flex justify-content-between align-items-center">
-                                <small class="text-light">ICE BSD City</small>
-                                <a href="#" class="btn btn-sm btn-outline-custom">Detail</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-md-4 mb-4">
-                    <div class="service-card h-100 card-gold">
-                        <div class="position-relative">
-                            <img src="https://images.unsplash.com/photo-1540039155733-5bb30b53aa14?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80" 
-                                 class="card-img-top" alt="Company Profile" style="height: 200px; object-fit: cover;">
-                            <div class="position-absolute top-0 end-0 bg-dark text-white px-2 py-1 m-2 rounded gold-border">
-                                <small class="gold-accent">CORPORATE</small>
-                            </div>
-                        </div>
-                        <div class="card-body">
-                            <span class="badge gold-bg gold-border gold-accent mb-2">INTERNAL</span>
-                            <h5 class="card-title gold-accent">8034 Company Profile Launch</h5>
-                            <p class="card-text text-light">Peluncuran company profile dan rebranding perusahaan dengan konsep futuristik.</p>
-                            <div class="d-flex justify-content-between align-items-center">
-                                <small class="text-light">The Ritz Carlton</small>
-                                <a href="#" class="btn btn-sm btn-outline-custom">Detail</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Event Categories Section -->
     <section class="section-light">
         <div class="container">
             <div class="text-center mb-5">
-                <h2 class="section-title">KATEGORI ACARA</h2>
-                <p class="lead" style="color: #e0e0e0;">Berbagai jenis acara yang telah kami handle dengan sukses</p>
+                <h2 class="section-title">FEATURED EVENTS</h2>
+                <p class="lead" style="color: #e0e0e0;">Acara-acara unggulan yang menjadi bukti kualitas dan pengalaman kami
+                </p>
             </div>
 
+            <!-- Main Featured Events - EPSON & FIBERSTAR -->
             <div class="row g-4">
-                <!-- Travel Events -->
-                <div class="col-lg-4 col-md-6">
-                    <div class="service-card p-4 h-100 text-center card-gold">
-                        <div class="service-icon mb-3">
-                            <i class="fas fa-plane"></i>
+                <!-- EPSON Event -->
+                <div class="col-lg-6">
+                    <div class="service-card p-0 overflow-hidden card-gold h-100">
+                        <div class="position-relative">
+                            <img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80"
+                                class="img-fluid w-100" alt="EPSON Event" style="height: 300px; object-fit: cover;">
                         </div>
-                        <h4 class="mb-3 gold-accent">TRAVEL EVENTS</h4>
-                        <div class="event-category-card bg-dark gold-border text-white p-3 rounded mb-3">
-                            <h5 class="mb-1 gold-accent">ASM GOES TO BANYUWANGI</h5>
-                            <small class="text-light">Company Retreat & Team Building</small>
-                        </div>
-                        <p class="mb-3 text-light">Acara perjalanan perusahaan yang menggabungkan kerja tim dengan pengalaman budaya lokal.</p>
-                        <a href="#" class="btn btn-sm btn-outline-custom">Lihat Acara Travel</a>
-                    </div>
-                </div>
+                        <div class="p-4 p-lg-5">
+                            <h3 class="mb-3 gold-accent text-center">EVENT EPSON</h3>
+                            <p class="mb-4 text-light">Mendorong Penggunaan Produk TKDN Menuju Indonesia Emas 2045</p>
 
-                <!-- Government Events -->
-                <div class="col-lg-4 col-md-6">
-                    <div class="service-card p-4 h-100 text-center card-gold">
-                        <div class="service-icon mb-3">
-                            <i class="fas fa-landmark"></i>
-                        </div>
-                        <h4 class="mb-3 gold-accent">GOVERNMENT EVENTS</h4>
-                        <div class="event-category-card bg-dark gold-border text-white p-3 rounded mb-3">
-                            <h5 class="mb-1 gold-accent">LAUNCHING 1000 STARTUP</h5>
-                            <small class="text-light">Government Program Launch</small>
-                        </div>
-                        <p class="mb-3 text-light">Program pemerintah untuk mendukung pertumbuhan startup lokal dengan dukungan penuh.</p>
-                        <a href="#" class="btn btn-sm btn-outline-custom">Lihat Acara Government</a>
-                    </div>
-                </div>
+                            <div class="row mb-4">
+                                <div class="col-12 col-sm-6 mb-3 mb-sm-0">
+                                    <small class="gold-accent">📍 Lokasi</small>
+                                    <p class="mb-2 text-light"><strong>IPB International Convention Center Bogor</strong>
+                                    </p>
+                                </div>
+                                <div class="col-12 col-sm-6">
+                                    <small class="gold-accent">📅 Hari / Tanggal</small>
+                                    <p class="mb-2 text-light"><strong>Kamis, 26 September 2024</strong></p>
+                                </div>
+                            </div>
 
-                <!-- Award Events -->
-                <div class="col-lg-4 col-md-6">
-                    <div class="service-card p-4 h-100 text-center card-gold">
-                        <div class="service-icon mb-3">
-                            <i class="fas fa-trophy"></i>
-                        </div>
-                        <h4 class="mb-3 gold-accent">AWARD EVENTS</h4>
-                        <div class="event-category-card bg-dark gold-border text-white p-3 rounded mb-3">
-                            <h5 class="mb-1 gold-accent">DYNATECH AWARDS</h5>
-                            <small class="text-light">Technology Excellence Awards</small>
-                        </div>
-                        <div class="event-category-card bg-dark gold-border text-white p-3 rounded mb-3">
-                            <h5 class="mb-1 gold-accent">GREAT PLACE TO WORK</h5>
-                            <small class="text-light">Employee Satisfaction Awards</small>
-                        </div>
-                        <a href="#" class="btn btn-sm btn-outline-custom">Lihat Acara Award</a>
-                    </div>
-                </div>
-
-                <!-- Internal Events -->
-                <div class="col-lg-4 col-md-6">
-                    <div class="service-card p-4 h-100 text-center card-gold">
-                        <div class="service-icon mb-3">
-                            <i class="fas fa-users"></i>
-                        </div>
-                        <h4 class="mb-3 gold-accent">INTERNAL EVENTS</h4>
-                        <div class="event-category-card bg-dark gold-border text-white p-3 rounded mb-3">
-                            <h5 class="mb-1 gold-accent">OCTOBER MADNESS</h5>
-                            <small class="text-light">Internal Company Festival</small>
-                        </div>
-                        <div class="event-category-card bg-dark gold-border text-white p-3 rounded mb-3">
-                            <h5 class="mb-1 gold-accent">DB OLYMPICS</h5>
-                            <small class="text-light">Internal Sports Competition</small>
-                        </div>
-                        <a href="#" class="btn btn-sm btn-outline-custom">Lihat Acara Internal</a>
-                    </div>
-                </div>
-
-                <!-- Conference & Expo -->
-                <div class="col-lg-4 col-md-6">
-                    <div class="service-card p-4 h-100 text-center card-gold">
-                        <div class="service-icon mb-3">
-                            <i class="fas fa-chalkboard-teacher"></i>
-                        </div>
-                        <h4 class="mb-3 gold-accent">CONFERENCE & EXPO</h4>
-                        <div class="event-category-card bg-dark gold-border text-white p-3 rounded mb-3">
-                            <h5 class="mb-1 gold-accent">INDONESIA RETAIL & E-COMMERCE</h5>
-                            <small class="text-light">Retail Industry Conference</small>
-                        </div>
-                        <div class="event-category-card bg-dark gold-border text-white p-3 rounded mb-3">
-                            <h5 class="mb-1 gold-accent">GET REAL WITH BRAZE</h5>
-                            <small class="text-light">Marketing Technology Summit</small>
-                        </div>
-                        <a href="#" class="btn btn-sm btn-outline-custom">Lihat CONFEX</a>
-                    </div>
-                </div>
-
-                <!-- Marketing Events -->
-                <div class="col-lg-4 col-md-6">
-                    <div class="service-card p-4 h-100 text-center card-gold">
-                        <div class="service-icon mb-3">
-                            <i class="fas fa-bullhorn"></i>
-                        </div>
-                        <h4 class="mb-3 gold-accent">MARKETING EVENTS</h4>
-                        <div class="event-category-card bg-dark gold-border text-white p-3 rounded mb-3">
-                            <h5 class="mb-1 gold-accent">ASTRA AUTO FEST</h5>
-                            <small class="text-light">Automotive Marketing Festival</small>
-                        </div>
-                        <div class="event-category-card bg-dark gold-border text-white p-3 rounded mb-3">
-                            <h5 class="mb-1 gold-accent">YOUNG LEADER FEST</h5>
-                            <small class="text-light">Youth Leadership Marketing</small>
-                        </div>
-                        <a href="#" class="btn btn-sm btn-outline-custom">Lihat Acara Marketing</a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Additional CONFEX Events -->
-    <section class="section">
-        <div class="container">
-            <div class="text-center mb-5">
-                <h2 class="section-title">CONFERENCE & EXHIBITION</h2>
-                <p class="lead" style="color: #e0e0e0;">Acara konferensi dan pameran profesional yang telah kami selenggarakan</p>
-            </div>
-
-            <div class="row g-4">
-                <div class="col-md-6 col-lg-3">
-                    <div class="service-card text-center h-100 card-gold">
-                        <div class="card-body">
-                            <span class="badge gold-bg gold-border gold-accent mb-3">CONFEX</span>
-                            <h5 class="gold-accent">INDONESIA RETAIL & E-COMMERCE</h5>
-                            <p class="mb-3 text-light">Konferensi retail dan e-commerce terbesar dengan 500+ peserta industri.</p>
-                            <small class="gold-accent">📅 November 2024</small>
+                            <div class="mt-4 d-flex flex-column flex-sm-row gap-2">
+                                <a href="{{ route('featured.event.detail', ['event' => 'epson']) }}"
+                                    class="btn btn-primary-custom me-0 me-sm-2">
+                                    <i class="fas fa-info-circle me-1"></i>Lihat Detail
+                                </a>
+                                <a href="{{ route('featured.event.gallery', ['event' => 'epson']) }}"
+                                    class="btn btn-outline-custom">
+                                    <i class="fas fa-images me-1"></i>Galeri
+                                </a>
+                            </div>
                         </div>
                     </div>
                 </div>
 
-                <div class="col-md-6 col-lg-3">
-                    <div class="service-card text-center h-100 card-gold">
-                        <div class="card-body">
-                            <span class="badge gold-bg gold-border gold-accent mb-3">CONFEX</span>
-                            <h5 class="gold-accent">GET REAL WITH BRAZE</h5>
-                            <p class="mb-3 text-light">Customer engagement platform summit dengan workshop interaktif.</p>
-                            <small class="gold-accent">📅 September 2024</small>
+                <!-- FIBERSTAR Event -->
+                <div class="col-lg-6">
+                    <div class="service-card p-0 overflow-hidden card-gold h-100">
+                        <div class="position-relative">
+                            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80"
+                                class="img-fluid w-100" alt="FIBERSTAR Event" style="height: 300px; object-fit: cover;">
                         </div>
-                    </div>
-                </div>
+                        <div class="p-4 p-lg-5">
+                            <h3 class="mb-3 gold-accent text-center">EVENT FIBERSTAR</h3>
+                            <p class="mb-4 text-light">Pemerataan Infrastruktur Digitalisasi Data Kesehatan Menuju Indonesia
+                                Emas 2045</p>
 
-                <div class="col-md-6 col-lg-3">
-                    <div class="service-card text-center h-100 card-gold">
-                        <div class="card-body">
-                            <span class="badge gold-bg gold-border gold-accent mb-3">CONFEX</span>
-                            <h5 class="gold-accent">NXT CX SUMMIT</h5>
-                            <p class="mb-3 text-light">Next generation customer experience summit dengan case study terbaru.</p>
-                            <small class="gold-accent">📅 Agustus 2024</small>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-md-6 col-lg-3">
-                    <div class="service-card text-center h-100 card-gold">
-                        <div class="card-body">
-                            <span class="badge gold-bg gold-border gold-accent mb-3">CONFEX</span>
-                            <h5 class="gold-accent">INDONESIA PRODUCT CONFERENCE</h5>
-                            <p class="mb-3 text-light">Product management conference dengan pembicara dari unicorn Indonesia.</p>
-                            <small class="gold-accent">📅 Juli 2024</small>
+                            <div class="row mb-4">
+                                <div class="col-12 col-sm-6 mb-3 mb-sm-0">
+                                    <small class="gold-accent">📍 Lokasi</small>
+                                    <p class="mb-2 text-light"><strong>IPB International Convention Center Bogor</strong>
+                                    </p>
+                                </div>
+                                <div class="col-12 col-sm-6">
+                                    <small class="gold-accent">📅 Hari / Tanggal</small>
+                                    <p class="mb-2 text-light"><strong>Kamis, 28 November 2024</strong></p>
+                                </div>
+                            </div>
+                            <div class="mt-4 d-flex flex-column flex-sm-row gap-2">
+                                <a href="{{ route('featured.event.detail', ['event' => 'fiberstar']) }}"
+                                    class="btn btn-primary-custom me-0 me-sm-2">
+                                    <i class="fas fa-info-circle me-1"></i>Lihat Detail
+                                </a>
+                                <a href="{{ route('featured.event.gallery', ['event' => 'fiberstar']) }}" 
+                                    class="btn btn-outline-custom">
+                                    <i class="fas fa-images me-1"></i>Galeri
+                                </a>
+                            </div>
                         </div>
                     </div>
                 </div>
@@ -318,27 +100,251 @@
     </section>
 
     <style>
-        .event-category-card {
-            transition: transform 0.3s ease;
-            cursor: pointer;
+        /* Hero Section dengan tema hitam-emas */
+        .hero-section {
+            background: var(--gradient-hero), url('{{ asset('image/epson/epson8.jpg') }}');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            color: white;
+            padding: 200px 0 150px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
         }
-        
-        .event-category-card:hover {
-            transform: translateY(-5px);
+
+        .section-light {
+            background-color: var(--black-secondary);
+            padding: 5rem 0;
+        }
+
+        .hero-title {
+            font-size: 4rem;
+            font-weight: 700;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.5);
+            letter-spacing: -0.5px;
+            background: var(--gradient-gold);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+
+        .hero-subtitle {
+            font-size: 1.5rem;
+            font-weight: 400;
+            margin-bottom: 40px;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+            color: #e0e0e0;
+        }
+
+        .section-title {
+            font-size: 2.8rem;
+            font-weight: 700;
+            margin-bottom: 30px;
+            color: white;
+            position: relative;
+            display: inline-block;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            width: 80px;
+            height: 4px;
+            background: var(--gradient-gold);
+            bottom: -15px;
+            left: 0;
+            border-radius: 2px;
+        }
+
+        .section-title.center::after {
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        .service-card {
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: var(--shadow-light);
+            transition: all 0.4s ease;
+            height: 100%;
+            border: none;
+            background: var(--black-secondary);
+            position: relative;
+            border: 1px solid rgba(212, 175, 55, 0.1);
+        }
+
+        .service-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 5px;
+            background: var(--gradient-gold);
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-strong);
+            border-color: rgba(212, 175, 55, 0.3);
+        }
+
+        .card-gold {
+            border: 1px solid rgba(212, 175, 55, 0.3);
+            background: linear-gradient(145deg, #1a1a1a, #0f0f0f);
+            box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.5), -5px -5px 15px rgba(40, 40, 40, 0.1);
+        }
+
+        .gold-accent {
+            color: var(--gold-primary);
+        }
+
+        .text-light {
+            color: #e0e0e0 !important;
+        }
+
+        .btn-primary-custom {
+            background: var(--gradient-gold);
+            border: none;
+            padding: 14px 40px;
+            font-weight: 600;
+            border-radius: 50px;
+            transition: all 0.3s ease;
             box-shadow: var(--shadow-gold);
+            letter-spacing: 0.5px;
+            color: var(--black-primary);
+            position: relative;
+            overflow: hidden;
+            z-index: 1;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
         }
-        
-        .service-card .badge {
-            font-size: 0.7rem;
-            padding: 0.4rem 0.8rem;
+
+        .btn-primary-custom::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: var(--gradient-gold-vertical);
+            z-index: -1;
+            transition: opacity 0.3s ease;
+            opacity: 1;
         }
-        
-        .card-img-top {
-            border-bottom: 3px solid var(--gold-primary);
+
+        .btn-primary-custom:hover::before {
+            opacity: 0.9;
         }
-        
-        .bg-purple {
-            background: linear-gradient(135deg, #6f42c1 0%, #8e44ad 100%) !important;
+
+        .btn-primary-custom:hover {
+            transform: translateY(-3px);
+            box-shadow: var(--shadow-gold-strong);
+            color: var(--black-primary);
+        }
+
+        .btn-outline-custom {
+            border: 2px solid var(--gold-primary);
+            color: var(--gold-primary);
+            background: transparent;
+            padding: 12px 35px;
+            font-weight: 600;
+            border-radius: 50px;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+            z-index: 1;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+        }
+
+        .btn-outline-custom::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 0%;
+            height: 100%;
+            background: var(--gradient-gold);
+            transition: all 0.3s ease;
+            z-index: -1;
+        }
+
+        .btn-outline-custom:hover::before {
+            width: 100%;
+        }
+
+        .btn-outline-custom:hover {
+            color: var(--black-primary);
+            transform: translateY(-3px);
+            box-shadow: var(--shadow-gold);
+            border-color: transparent;
+        }
+
+        /* Animations */
+        .fade-in-up {
+            animation: fadeInUp 0.8s ease-out;
+        }
+
+        .delay-1 {
+            animation-delay: 0.2s;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @media (max-width: 768px) {
+            .hero-section {
+                padding: 150px 0 100px;
+                background-attachment: scroll;
+            }
+
+            .hero-title {
+                font-size: 2.8rem;
+            }
+
+            .hero-subtitle {
+                font-size: 1.2rem;
+            }
+
+            .section-title {
+                font-size: 2.2rem;
+            }
+
+            .btn-primary-custom,
+            .btn-outline-custom {
+                width: 100%;
+                justify-content: center;
+                padding: 12px 20px;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .hero-section {
+                padding: 120px 0 80px;
+            }
+
+            .hero-title {
+                font-size: 2.2rem;
+            }
+
+            .hero-subtitle {
+                font-size: 1.1rem;
+            }
         }
     </style>
-@endsection 
+@endsection
