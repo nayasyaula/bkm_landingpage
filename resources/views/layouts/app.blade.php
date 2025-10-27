@@ -37,12 +37,34 @@
             box-sizing: border-box;
         }
 
+        /* FIX: Struktur layout yang tepat */
+        html,
+        body {
+            height: 100%;
+            margin: 0;
+            padding: 0;
+        }
+
         body {
             font-family: 'Poppins', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             color: #e0e0e0;
             line-height: 1.6;
             overflow-x: hidden;
             background-color: var(--black-primary);
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        /* FIX: Main content area yang flexible */
+        .main-wrapper {
+            flex: 1 0 auto;
+            width: 100%;
+        }
+
+        /* FIX: Footer tetap di bawah */
+        .footer-wrapper {
+            flex-shrink: 0;
         }
 
         h1,
@@ -74,17 +96,18 @@
             font-size: 1.8rem;
             color: white !important;
             letter-spacing: 0.5px;
+            display: flex;
+            align-items: center;
         }
 
         .navbar-brand img {
-            height: 60px;
+            height: 90px;
             transition: all 0.3s ease;
-            filter: brightness(0) invert(1);
         }
 
         @media (max-width: 768px) {
             .navbar-brand img {
-                height: 50px;
+                height: 75px;
             }
         }
 
@@ -336,12 +359,70 @@
             border-color: transparent;
         }
 
+        /* Enhanced Logo Styling */
+        .logo-enhanced {
+            height: 80px;
+            width: auto;
+            display: block;
+            transition: all 0.3s ease;
+        }
+
+        .logo-gold-frame {
+            background: linear-gradient(135deg, var(--gold-primary), var(--gold-secondary));
+            padding: 8px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(212, 175, 55, 0.3);
+            position: relative;
+            overflow: hidden;
+            display: inline-block;
+        }
+
+        .logo-gold-frame::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(45deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+            transform: translateX(-100%);
+            transition: transform 0.6s;
+        }
+
+        .logo-gold-frame:hover::before {
+            transform: translateX(100%);
+        }
+
+        @media (min-width: 768px) {
+            .logo-enhanced {
+                height: 95px;
+            }
+
+            .logo-gold-frame {
+                padding: 10px;
+                border-radius: 15px;
+            }
+        }
+
+        /* PERBAIKAN: Footer Logo berwarna (menghapus filter) */
+        .footer-logo {
+            height: 80px;
+            margin-bottom: 15px;
+            /* Menghapus filter untuk logo berwarna */
+            transition: all 0.3s ease;
+        }
+
+        .footer-logo:hover {
+            transform: scale(1.05);
+        }
+
         footer {
             background: var(--gradient-primary);
             color: #e0e0e0;
-            padding: 60px 0 20px;
+            padding: 40px 0 20px;
             position: relative;
             border-top: 1px solid rgba(212, 175, 55, 0.2);
+            width: 100%;
         }
 
         footer::before {
@@ -354,12 +435,14 @@
             background: var(--gradient-gold);
         }
 
+        /* PERBAIKAN: Mengatur posisi kontak footer lebih ke atas */
         .footer-contact {
-            margin-top: 20px;
+            margin-top: 0;
+            padding-top: 0;
         }
 
         .footer-contact p {
-            margin-bottom: 10px;
+            margin-bottom: 8px;
         }
 
         .social-icons a {
@@ -412,38 +495,7 @@
             animation-delay: 0.6s;
         }
 
-        /* Why Us Page Specific Styles */
-        .value-title {
-            font-size: 2.2rem;
-            font-weight: 700;
-            color: white;
-            margin-bottom: 1rem;
-        }
-
-        .value-subtitle {
-            font-size: 1.4rem;
-            font-weight: 600;
-            color: var(--gold-primary);
-            margin: 1.5rem 0 1rem 0;
-            border-top: 2px solid rgba(212, 175, 55, 0.2);
-            padding-top: 1rem;
-        }
-
-        .highlight-percentage {
-            background: var(--gradient-gold);
-            color: var(--black-primary);
-            padding: 2.5rem;
-            border-radius: 15px;
-            text-align: center;
-            box-shadow: var(--shadow-medium);
-        }
-
-        .highlight-percentage h3 {
-            margin: 0;
-            font-size: 2.8rem;
-            font-weight: 700;
-        }
-
+        /* Section Styles */
         .section-dark {
             background: var(--gradient-hero), url('{{ asset('image/ball.jpg') }}');
             background-size: cover;
@@ -481,6 +533,7 @@
 
         .section {
             padding: 5rem 0;
+            min-height: 50vh;
         }
 
         .btn-contact {
@@ -502,59 +555,10 @@
             color: var(--black-primary);
         }
 
-        .two-column-list {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 2rem;
-            margin: 2rem 0;
-        }
-
-        .service-list {
-            list-style: none;
-            padding: 0;
-            margin: 1rem 0;
-        }
-
-        .service-list li {
-            padding: 0.7rem 0;
-            font-size: 1.1rem;
-            position: relative;
-            padding-left: 30px;
-            color: #e0e0e0;
-        }
-
-        .service-list li::before {
-            content: '\f00c';
-            font-family: 'Font Awesome 6 Free';
-            font-weight: 900;
-            position: absolute;
-            left: 0;
-            color: var(--gold-primary);
-        }
-
-        /* Floating elements */
-        .floating {
-            animation: floating 3s ease-in-out infinite;
-        }
-
-        @keyframes floating {
-            0% {
-                transform: translate(0, 0px);
-            }
-
-            50% {
-                transform: translate(0, 15px);
-            }
-
-            100% {
-                transform: translate(0, -0px);
-            }
-        }
-
-        /* Back to top button */
+        /* FIX: Back to top button positioning */
         .back-to-top {
             position: fixed;
-            bottom: 30px;
+            bottom: 80px;
             right: 30px;
             width: 50px;
             height: 50px;
@@ -577,11 +581,6 @@
             visibility: visible;
         }
 
-        .back-to-top:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 8px 20px rgba(212, 175, 55, 0.5);
-        }
-
         /* Gold accent elements */
         .gold-accent {
             color: var(--gold-primary);
@@ -593,45 +592,6 @@
 
         .gold-bg {
             background-color: rgba(212, 175, 55, 0.1);
-        }
-
-        /* Text selection */
-        ::selection {
-            background: var(--gold-primary);
-            color: var(--black-primary);
-        }
-
-        /* Scrollbar styling */
-        ::-webkit-scrollbar {
-            width: 8px;
-        }
-
-        ::-webkit-scrollbar-track {
-            background: var(--black-secondary);
-        }
-
-        ::-webkit-scrollbar-thumb {
-            background: var(--gradient-gold);
-            border-radius: 4px;
-        }
-
-        /* Responsive adjustments */
-        @media (max-width: 768px) {
-            .hero-title {
-                font-size: 2.8rem;
-            }
-
-            .hero-subtitle {
-                font-size: 1.2rem;
-            }
-
-            .section-title {
-                font-size: 2.2rem;
-            }
-
-            .two-column-list {
-                grid-template-columns: 1fr;
-            }
         }
 
         /* Additional Black Gold Elements */
@@ -655,6 +615,35 @@
             background: linear-gradient(145deg, #1a1a1a, #0f0f0f);
             box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.5), -5px -5px 15px rgba(40, 40, 40, 0.1);
         }
+
+        /* Responsive adjustments */
+        @media (max-width: 768px) {
+            .hero-title {
+                font-size: 2.8rem;
+            }
+
+            .hero-subtitle {
+                font-size: 1.2rem;
+            }
+
+            .section-title {
+                font-size: 2.2rem;
+            }
+
+            .section {
+                padding: 3rem 0;
+                min-height: 40vh;
+            }
+
+            .back-to-top {
+                bottom: 70px;
+                right: 20px;
+            }
+            
+            .footer-logo {
+                height: 60px;
+            }
+        }
     </style>
 </head>
 
@@ -663,7 +652,8 @@
     <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
         <div class="container">
             <a class="navbar-brand" href="{{ route('home') }}">
-                <img src="{{ asset('image/bkm.png') }}" alt="BINTANG KREASI MULTIVISION" class="navbar-logo">
+                <!-- Logo berwarna -->
+                <img src="{{ asset('image/bkm.png') }}" alt="BINTANG KREASI MULTIVISION" class="logo-enhanced">
             </a>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
                 <span class="navbar-toggler-icon"></span>
@@ -680,71 +670,88 @@
                         <a class="nav-link" href="{{ route('featured') }}">Featured Events</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link" href="{{ route('event-insight') }}">Event Information</a>
+                        <a class="nav-link" href="{{ route('blog.index') }}">Event Information</a>
                     </li>
                 </ul>
             </div>
         </div>
     </nav>
 
-    <main>
-        @yield('content')
-    </main>
+    <!-- FIX: Main content wrapper -->
+    <div class="main-wrapper">
+        <main>
+            @yield('content')
+        </main>
 
-    <!-- CTA Section -->
-    <section class="section-3">
-        <div class="container">
-            <div class="row justify-content-center text-center">
-                <div class="col-lg-8">
-                    <h2 class="mb-4">Siap Mewujudkan Acara Impian Anda?</h2>
-                    <p class="lead mb-4">Konsultasikan kebutuhan acara Anda dengan tim profesional kami</p>
-                    <a href="#" class="btn btn-contact me-3">
-                        <i class="fas fa-phone me-2"></i>Hubungi Kami
-                    </a>
-                    <a href="#" class="btn btn-outline-custom">
-                        <i class="fas fa-calendar me-2"></i>Konsultasi
-                    </a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer>
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-6 mb-4 mb-lg-0">
-                    <div class="footer-contact">
-                        <h4 class="mb-3">Bintang Kreasi Multivision</h4>
-                        <p><i class="fas fa-envelope me-2"></i> bintangkreasimultivition@gmail.com</p>
-                        <p><i class="fas fa-phone me-2"></i> +62 811 882 1453</p>
-                        <p><i class="fas fa-map-marker-alt me-2"></i>Grand Artzimar, Jl. Artzimar II No.24 Blok A No. 3,
-                            RT.01/RW.01, Tegal Gundil, Kec. Bogor Utara, Kota Bogor, Jawa Barat 16152</p>
-                    </div>
-                </div>
-                <div class="col-lg-6">
-                    <h4 class="mb-3">Tentang Kami</h4>
-                    <p class="mb-4">
-                        Bintang Kreasi Multivision adalah perusahaan event organizer terkemuka
-                        yang berdedikasi untuk menciptakan pengalaman acara yang tak terlupakan.
-                        Dengan tim profesional yang berpengalaman, kami siap mewujudkan visi
-                        Anda menjadi kenyataan.
-                    </p>
-                    <div class="social-icons">
-                        <a href="https://www.instagram.com/bintangkreasimultivision"><i
-                                class="fab fa-instagram"></i></a>
-                        <a
-                            href="https://www.linkedin.com/company/bintang-kreasi-multivision-creative-eo/?originalSubdomain=id"><i
-                                class="fab fa-linkedin-in"></i></a>
+        <!-- CTA Section -->
+        <section class="section-3">
+            <div class="container">
+                <div class="row justify-content-center text-center">
+                    <div class="col-lg-8">
+                        <h2 class="mb-4 gold-accent">Siap Bekerjasama dengan Kami?</h2>
+                        <p class="lead mb-4">Konsultasikan kebutuhan acara Anda dengan tim profesional kami</p>
+                        <div class="d-flex justify-content-center flex-wrap gap-3">
+                            <a href="https://wa.me/628118821453?text=Halo%20Bintang%20Kreasi%20Multivision,%20saya%20ingin%20konsultasi%20tentang%20acara"
+                                class="btn btn-primary-custom" target="_blank">
+                                <i class="fab fa-whatsapp me-2"></i>Hubungi WhatsApp
+                            </a>
+                            <a href="mailto: bintangkreasimultivision@gmail.com" class="btn btn-outline-custom">
+                                <i class="fas fa-envelope me-2"></i>Email Kami
+                            </a>
+                        </div>
                     </div>
                 </div>
             </div>
-            <hr class="mt-4 mb-3" style="border-color: rgba(212, 175, 55, 0.2);">
-            <div class="text-center">
-                <p>&copy; 2025 Bintang Kreasi Multivision. Semua Hak Dilindungi.</p>
+        </section>
+    </div>
+
+    <!-- FIX: Footer wrapper -->
+    <div class="footer-wrapper">
+        <footer>
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-4 mb-4 mb-lg-0">
+                        <!-- Logo dan kontak dikeatasin -->
+                        <div class="footer-contact">
+                            <!-- PERBAIKAN: Logo footer berwarna -->
+                            <img src="{{ asset('image/bkm.png') }}" alt="BINTANG KREASI MULTIVISION" class="footer-logo">
+                            <p><i class="fas fa-envelope me-2"></i> bintangkreasimultivision@gmail.com</p>
+                            <p><i class="fas fa-phone me-2"></i> +62 811 882 1453</p>
+                            <p><i class="fas fa-map-marker-alt me-2"></i>Grand Artzimar, Jl. Artzimar II No.24 Blok A
+                                No. 3,
+                                RT.01/RW.01, Tegal Gundil, Kec. Bogor Utara, Kota Bogor, Jawa Barat 16152</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 mb-4 mb-lg-0">
+                        <h4 class="mb-3">Tentang Kami</h4>
+                        <p class="mb-4">
+                            Bintang Kreasi Multivision adalah perusahaan event organizer terkemuka
+                            yang berdedikasi untuk menciptakan pengalaman acara yang tak terlupakan.
+                            Dengan tim profesional yang berpengalaman, kami siap mewujudkan visi
+                            Anda menjadi kenyataan.
+                        </p>
+                    </div>
+                    <div class="col-lg-4">
+                        <h4 class="mb-3">Ikuti Kami</h4>
+                        <p class="mb-3">Tetap terhubung dengan kami melalui media sosial:</p>
+                        <div class="social-icons">
+                            <a href="https://www.instagram.com/bintangkreasimultivision"><i
+                                    class="fab fa-instagram"></i></a>
+                            <a
+                                href="https://www.linkedin.com/company/bintang-kreasi-multivision-creative-eo/?originalSubdomain=id"><i
+                                    class="fab fa-linkedin-in"></i></a>
+                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#"><i class="fab fa-youtube"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <hr class="mt-4 mb-3" style="border-color: rgba(212, 175, 55, 0.2);">
+                <div class="text-center">
+                    <p>&copy; 2025 Bintang Kreasi Multivision. Semua Hak Dilindungi.</p>
+                </div>
             </div>
-        </div>
-    </footer>
+        </footer>
+    </div>
 
     <!-- Back to top button -->
     <a href="#" class="back-to-top">
@@ -754,7 +761,7 @@
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
     <script>
         // Navbar scroll effect
-        window.addEventListener('scroll', function() {
+        window.addEventListener('scroll', function () {
             const navbar = document.querySelector('.navbar');
             if (window.scrollY > 50) {
                 navbar.classList.add('scrolled');
@@ -766,7 +773,7 @@
         // Back to top button
         const backToTopButton = document.querySelector('.back-to-top');
 
-        window.addEventListener('scroll', function() {
+        window.addEventListener('scroll', function () {
             if (window.scrollY > 300) {
                 backToTopButton.classList.add('active');
             } else {
@@ -774,7 +781,7 @@
             }
         });
 
-        backToTopButton.addEventListener('click', function(e) {
+        backToTopButton.addEventListener('click', function (e) {
             e.preventDefault();
             window.scrollTo({
                 top: 0,
@@ -788,7 +795,7 @@
             rootMargin: '0px 0px -50px 0px'
         };
 
-        const observer = new IntersectionObserver(function(entries) {
+        const observer = new IntersectionObserver(function (entries) {
             entries.forEach(entry => {
                 if (entry.isIntersecting) {
                     entry.target.classList.add('fade-in-up');
@@ -797,37 +804,12 @@
         }, observerOptions);
 
         // Observe elements that should animate on scroll
-        document.addEventListener('DOMContentLoaded', function() {
+        document.addEventListener('DOMContentLoaded', function () {
             const elementsToAnimate = document.querySelectorAll('.service-card, .highlight-card, .section-title');
             elementsToAnimate.forEach(el => {
                 observer.observe(el);
             });
         });
-
-        // Add gold shimmer effect to buttons on hover
-        document.querySelectorAll('.btn-primary-custom, .btn-contact').forEach(button => {
-            button.addEventListener('mouseenter', function() {
-                this.style.background = 'linear-gradient(135deg, #ffd700 0%, #d4af37 50%, #ffd700 100%)';
-                this.style.backgroundSize = '200% 100%';
-                this.style.animation = 'shimmer 1.5s infinite';
-            });
-
-            button.addEventListener('mouseleave', function() {
-                this.style.background = '';
-                this.style.backgroundSize = '';
-                this.style.animation = '';
-            });
-        });
-
-        // Add shimmer animation
-        const style = document.createElement('style');
-        style.textContent = `
-            @keyframes shimmer {
-                0% { background-position: -200% 0; }
-                100% { background-position: 200% 0; }
-            }
-        `;
-        document.head.appendChild(style);
     </script>
 </body>
 

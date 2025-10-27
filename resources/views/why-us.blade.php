@@ -1,263 +1,245 @@
 @extends('layouts.app')
 
 @section('content')
-    <!-- Hero Section -->
-    <section class="section-2" style="padding: 150px 0 100px;">
+    <!-- Hero Section dengan background gambar lokal -->
+    <section class="hero-section"
+        style="background: var(--gradient-hero), url('{{ asset('image/epson/epson17.jpg') }}'); background-size: cover; background-position: center; background-attachment: fixed;">
         <div class="container">
-            <div class="text-center">
-                <h1 class="hero-title fade-in-up">MENGAPA MEMILIH KAMI?</h1>
-                <p class="hero-subtitle fade-in-up delay-1">Lebih dari Sekadar Event Organizer - Kami adalah Partner untuk Kesuksesan Acara Anda</p>
-                
-                <div class="row justify-content-center mt-5">
-                    <div class="col-lg-10">
-                        <div class="service-card p-5 position-relative overflow-hidden">
-                            <div class="floating" style="position: absolute; top: -50px; right: -50px; width: 200px; height: 200px; background: var(--gradient-gold); opacity: 0.1; border-radius: 50%;"></div>
-                            
-                            <h2 class="section-title text-center mb-4" style="color: white;">Solusi Lengkap dalam Satu Tempat</h2>
-                            <div class="row align-items-center">
-                                <div class="col-md-8">
-                                    <div class="service-list">
-                                        <li><strong class="gold-accent">10+ Tahun Pengalaman</strong> di industri event organizer</li>
-                                        <li><strong class="gold-accent">300+ Projek Sukses</strong> dengan berbagai klien ternama</li>
-                                        <li><strong class="gold-accent">Tim Profesional</strong> yang berpengalaman dan bersertifikat</li>
-                                        <li><strong class="gold-accent">Teknologi Terkini</strong> untuk acara hybrid dan virtual</li>
-                                        <li><strong class="gold-accent">Jaringan Luas</strong> dengan vendor terpercaya</li>
-                                    </div>
-                                </div>
-                                <div class="col-md-4 text-center">
-                                    <div class="service-icon" style="font-size: 5rem;">
-                                        <i class="fas fa-crown"></i>
-                                    </div>
-                                    <p class="mt-3 gold-accent fw-bold">Premium Service</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
+            <h1 class="hero-title fade-in-up">MENGAPA MEMILIH KAMI</h1>
+            <p class="hero-subtitle fade-in-up delay-1">
+                Bintang Kreasi Multivision dapat memberikan solusi pada kebutuhan Event perusahaan serta desain produk Anda,
+                dengan tim yang kompeten dan memiliki waktu bekerja secara full time kami akan memberikan pelayanan yang
+                terbaik serta efisien.
+                <br><br>
+                Hadir di dunia bisnis dari tahun 2022 membuat kami sadar bahwa teknologi merupakan peranan yang sangatlah
+                penting untuk membangun bisnis.
+            </p>
         </div>
     </section>
 
-    <!-- Experience Section -->
+    <!-- Reasons Section -->
     <section class="section">
         <div class="container">
-            <div class="text-center">
-                <div class="row justify-content-center">
-                    <div class="col-lg-10">
-                        <p class="lead" style="font-size: 1.4rem; line-height: 1.8; color: #e0e0e0;">
-                            Lebih dari <strong class="gold-accent">satu dekade</strong> kami telah memproduksi <strong class="gold-accent">ratusan proyek sukses</strong> 
-                            dalam acara internal, acara pemasaran, dan dukungan acara di seluruh Indonesia.
-                            Setiap acara adalah cerita baru, setiap klien adalah partner jangka panjang.
-                        </p>
-                        
-                        <div class="row mt-5">
-                            <div class="col-md-3 col-6 mb-4">
-                                <div class="text-center">
-                                    <div class="highlight-percentage mb-3">
-                                        <h3 class="mb-0">10+</h3>
-                                    </div>
-                                    <h5 class="gold-accent">Tahun Pengalaman</h5>
-                                </div>
-                            </div>
-                            <div class="col-md-3 col-6 mb-4">
-                                <div class="text-center">
-                                    <div class="highlight-percentage mb-3">
-                                        <h3 class="mb-0">300+</h3>
-                                    </div>
-                                    <h5 class="gold-accent">Projek Sukses</h5>
-                                </div>
-                            </div>
-                            <div class="col-md-3 col-6 mb-4">
-                                <div class="text-center">
-                                    <div class="highlight-percentage mb-3">
-                                        <h3 class="mb-0">50+</h3>
-                                    </div>
-                                    <h5 class="gold-accent">Klien Corporate</h5>
-                                </div>
-                            </div>
-                            <div class="col-md-3 col-6 mb-4">
-                                <div class="text-center">
-                                    <div class="highlight-percentage mb-3">
-                                        <h3 class="mb-0">98%</h3>
-                                    </div>
-                                    <h5 class="gold-accent">Tingkat Kepuasan</h5>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="mt-5">
-                            <a href="#" class="btn btn-primary-custom me-3">
-                                <i class="fas fa-calendar-alt me-2"></i>JELAJAHI ACARA UTAMA
-                            </a>
-                            <a href="#" class="btn btn-outline-custom">
-                                <i class="fas fa-play-circle me-2"></i>LIHAT DEMO VIDEO
-                            </a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Expertise Section -->
-    <section class="section-light">
-        <div class="container">
-            <div class="text-center">
-                <h1 class="section-title">KEAHLIAN & SPESIALISASI KAMI</h1>
-                <p class="lead mb-5" style="font-size: 1.3rem; color: #e0e0e0;">
-                    Kami memahami kebutuhan unik Anda dan menyediakan <strong class="gold-accent">solusi kreatif yang berkualitas tinggi</strong>
-                </p>
-                
-                <div class="row">
-                    <div class="col-lg-3 col-md-6 mb-4">
-                        <div class="service-card p-4 text-center h-100 card-gold">
-                            <div class="service-icon mb-3">
-                                <i class="fas fa-lightbulb"></i>
-                            </div>
-                            <h4 class="gold-accent">Kreativitas Tanpa Batas</h4>
-                            <p class="text-light">Ide-ide inovatif yang membuat acara Anda berbeda dan memorable</p>
-                        </div>
-                    </div>
-                    <div class="col-lg-3 col-md-6 mb-4">
-                        <div class="service-card p-4 text-center h-100 card-gold">
-                            <div class="service-icon mb-3">
-                                <i class="fas fa-cogs"></i>
-                            </div>
-                            <h4 class="gold-accent">Eksekusi Presisi</h4>
-                            <p class="text-light">Perencanaan detail dan eksekusi sempurna untuk hasil terbaik</p>
-                        </div>
-                    </div>
-                    <div class="col-lg-3 col-md-6 mb-4">
-                        <div class="service-card p-4 text-center h-100 card-gold">
-                            <div class="service-icon mb-3">
-                                <i class="fas fa-users"></i>
-                            </div>
-                            <h4 class="gold-accent">Tim Profesional</h4>
-                            <p class="text-light">Staff berpengalaman dengan sertifikasi industri event</p>
-                        </div>
-                    </div>
-                    <div class="col-lg-3 col-md-6 mb-4">
-                        <div class="service-card p-4 text-center h-100 card-gold">
-                            <div class="service-icon mb-3">
-                                <i class="fas fa-shield-alt"></i>
-                            </div>
-                            <h4 class="gold-accent">Kualitas Terjamin</h4>
-                            <p class="text-light">Standar kualitas tinggi dengan garansi kepuasan klien</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Values Section -->
-    <section class="section">
-        <div class="container">
-            <div class="text-center mb-5">
-                <h1 class="section-title">NILAI-NILAI KAMI</h1>
-                <p class="lead" style="color: #e0e0e0;">Prinsip yang membedakan kami dalam setiap proyek</p>
-            </div>
-            
-            <div class="row mb-5">
-                <!-- PASSIONATE -->
-                <div class="col-lg-6 mb-4">
-                    <div class="service-card p-4 h-100 card-gold">
-                        <div class="d-flex align-items-center mb-3">
-                            <div class="service-icon me-3">
-                                <i class="fas fa-heart"></i>
-                            </div>
-                            <h1 class="value-title mb-0 gold-accent">BERGAIRAH</h1>
-                        </div>
-                        <p style="font-size: 1.1rem; line-height: 1.8; color: #e0e0e0;">
-                            Ini bukan hanya bisnis bagi kami, ini adalah <strong class="gold-accent">gairah dan panggilan jiwa</strong>. 
-                            Antusiasme kami dalam menciptakan pengalaman acara yang luar biasa 
-                            adalah yang membedakan kami dari yang lain.
-                        </p>
-                        
-                        <h2 class="value-subtitle gold-accent">PENGALAMAN CERDAS</h2>
-                        <p style="font-size: 1.1rem; line-height: 1.8; color: #e0e0e0;">
-                            Sebagai sebuah bisnis yang telah bertahan lebih dari satu dekade, 
-                            kami berkomitmen untuk memberikan <strong class="gold-accent">layanan profesional yang bernilai tinggi</strong> 
-                            dengan efisiensi biaya yang optimal untuk klien kami.
-                        </p>
-                    </div>
-                </div>
-
-                <!-- ENTHUSIASTIC -->
-                <div class="col-lg-6 mb-4">
-                    <div class="service-card p-4 h-100 card-gold">
-                        <div class="d-flex align-items-center mb-3">
-                            <div class="service-icon me-3">
-                                <i class="fas fa-fire"></i>
-                            </div>
-                            <h1 class="value-title mb-0 gold-accent">ANTUSIAS</h1>
-                        </div>
-                        <p style="font-size: 1.1rem; line-height: 1.8; color: #e0e0e0;">
-                            Di Bintang Kreasi Multivision, setiap acara memberi kami <strong class="gold-accent">adrenalin dan energi positif</strong> 
-                            untuk menjadikannya 'GRAND' dan tak terlupakan. Semangat ini 
-                            menular kepada seluruh tim dan peserta acara.
-                        </p>
-                        
-                        <h2 class="value-subtitle gold-accent">LAYANAN EXCELLENT</h2>
-                        <p style="font-size: 1.1rem; line-height: 1.8; color: #e0e0e0;">
-                            Layanan pelanggan adalah <strong class="gold-accent">jantung bisnis kami</strong>. Kami selalu berusaha untuk 
-                            menjaga jalur komunikasi yang jelas, transparan, dan responsif 
-                            dengan setiap klien dari awal hingga pasca-acara.
-                        </p>
-                    </div>
+            <div class="row justify-content-center mb-5">
+                <div class="col-lg-10 text-center">
+                    <h2 class="section-title">Keunggulan Bintang Kreasi Multivision</h2>
+                    <p class="lead" style="color: #e0e0e0;">
+                        Dengan pengalaman lebih dari satu dekade di industri MICE, kami telah membuktikan komitmen
+                        untuk memberikan yang terbaik dalam setiap acara yang kami tangani.
+                    </p>
                 </div>
             </div>
 
             <div class="row">
-                <!-- CREATIVE -->
-                <div class="col-lg-6 mb-4">
-                    <div class="service-card p-4 h-100 card-gold">
-                        <div class="d-flex align-items-center mb-3">
-                            <div class="service-icon me-3">
-                                <i class="fas fa-palette"></i>
-                            </div>
-                            <h1 class="value-title mb-0 gold-accent">KREATIF & INOVATIF</h1>
+                <!-- Reason 1 -->
+                <div class="col-lg-4 col-md-6 mb-5">
+                    <div class="reason-card text-center p-4 h-100 card-gold">
+                        <div class="reason-icon mb-4">
+                            <i class="fas fa-award"></i>
                         </div>
-                        <p style="font-size: 1.1rem; line-height: 1.8; color: #e0e0e0;">
-                            Kami terus berinovasi dengan <strong class="gold-accent">konsep-konsep segar dan teknologi terkini</strong>. 
-                            Dari virtual reality experience hingga interactive digital activation, 
-                            kami menghadirkan wow factor dalam setiap acara.
+                        <h4 class="gold-accent mb-3">Pengalaman Panjang</h4>
+                        <p class="text-light">
+                            Dengan pengalaman panjang di dunia event organizer, kami telah memiliki pemahaman mendalam dan kemampuan untuk menghadapi berbagai tantangan dalam setiap penyelenggaraan acara.
                         </p>
-                        
-                        <div class="mt-4">
-                            <h4 class="fw-bold gold-accent">Teknologi yang Kami Gunakan:</h4>
-                            <div class="d-flex flex-wrap gap-2 mt-2">
-                                <span class="badge gold-bg gold-border p-2 gold-accent">Virtual Reality</span>
-                                <span class="badge gold-bg gold-border p-2 gold-accent">Live Streaming</span>
-                                <span class="badge gold-bg gold-border p-2 gold-accent">Interactive Apps</span>
-                                <span class="badge gold-bg gold-border p-2 gold-accent">Augmented Reality</span>
+                    </div>
+                </div>
+
+                <!-- Reason 2 -->
+                <div class="col-lg-4 col-md-6 mb-5">
+                    <div class="reason-card text-center p-4 h-100 card-gold">
+                        <div class="reason-icon mb-4">
+                            <i class="fas fa-lightbulb"></i>
+                        </div>
+                        <h4 class="gold-accent mb-3">Kreativitas Tanpa Batas</h4>
+                        <p class="text-light">
+                            Tim kreatif kami selalu menghadirkan ide-ide segar dan inovatif untuk membuat acara Anda
+                            berbeda, berkesan, dan sesuai dengan identitas brand atau tujuan acara.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Reason 3 -->
+                <div class="col-lg-4 col-md-6 mb-5">
+                    <div class="reason-card text-center p-4 h-100 card-gold">
+                        <div class="reason-icon mb-4">
+                            <i class="fas fa-cogs"></i>
+                        </div>
+                        <h4 class="gold-accent mb-3">Solusi Lengkap Satu Pintu</h4>
+                        <p class="text-light">
+                            Dari perencanaan, produksi, hingga eksekusi - kami menyediakan semua yang Anda butuhkan
+                            untuk acara yang sukses tanpa harus berurusan dengan banyak vendor.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Reason 4 -->
+                <div class="col-lg-4 col-md-6 mb-5">
+                    <div class="reason-card text-center p-4 h-100 card-gold">
+                        <div class="reason-icon mb-4">
+                            <i class="fas fa-user-tie"></i>
+                        </div>
+                        <h4 class="gold-accent mb-3">Tim Profesional Berdedikasi</h4>
+                        <p class="text-light">
+                            Didukung oleh tim yang berpengalaman, terampil, dan berkomitmen untuk memberikan
+                            yang terbaik dalam setiap detail acara yang kami tangani.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Reason 5 -->
+                <div class="col-lg-4 col-md-6 mb-5">
+                    <div class="reason-card text-center p-4 h-100 card-gold">
+                        <div class="reason-icon mb-4">
+                            <i class="fas fa-handshake"></i>
+                        </div>
+                        <h4 class="gold-accent mb-3">Fleksibel dan Responsif</h4>
+                        <p class="text-light">
+                            Kami memahami bahwa setiap klien memiliki kebutuhan unik. Itulah mengapa kami
+                            selalu fleksibel dan responsif terhadap masukan serta perubahan yang diperlukan.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Reason 6 -->
+                <div class="col-lg-4 col-md-6 mb-5">
+                    <div class="reason-card text-center p-4 h-100 card-gold">
+                        <div class="reason-icon mb-4">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <h4 class="gold-accent mb-3">Terbukti dan Terpercaya</h4>
+                        <p class="text-light">
+                            Dengan portofolio lebih dari 300 proyek sukses dan klien dari berbagai industri,
+                            kami telah membuktikan kualitas dan keandalan layanan kami.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Nilai-Nilai Perusahaan Section (Opsi 1) -->
+    <section class="section-light">
+        <div class="container">
+            <h2 class="section-title text-center">Nilai-Nilai Perusahaan</h2>
+            <p class="text-center lead mb-5" style="color: #e0e0e0;">
+                Prinsip yang menjadi fondasi dalam setiap layanan kami
+            </p>
+
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <div class="value-card text-center p-4 h-100 card-gold">
+                        <div class="value-icon mb-4">
+                            <i class="fas fa-handshake"></i>
+                        </div>
+                        <h4 class="gold-accent mb-3">Integritas</h4>
+                        <p class="text-light">
+                            Kami menjunjung tinggi kejujuran dan transparansi dalam setiap kerjasama.
+                            Komitmen kami adalah memberikan yang terbaik sesuai dengan kesepakatan.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 mb-4">
+                    <div class="value-card text-center p-4 h-100 card-gold">
+                        <div class="value-icon mb-4">
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <h4 class="gold-accent mb-3">Kualitas Premium</h4>
+                        <p class="text-light">
+                            Tidak ada kompromi untuk kualitas. Setiap detail acara diperhatikan
+                            dengan seksama untuk memastikan pengalaman terbaik bagi klien.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 mb-4">
+                    <div class="value-card text-center p-4 h-100 card-gold">
+                        <div class="value-icon mb-4">
+                            <i class="fas fa-lightbulb"></i>
+                        </div>
+                        <h4 class="gold-accent mb-3">Inovasi Berkelanjutan</h4>
+                        <p class="text-light">
+                            Kami terus berinovasi mengikuti perkembangan tren event terbaru
+                            untuk memberikan konsep yang fresh dan relevan dengan zaman.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Komitmen Kami Section (Opsi 2) -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title text-center">Komitmen Kami</h2>
+            <p class="text-center lead mb-5" style="color: #e0e0e0;">
+                Janji yang kami tepati dalam setiap proyek
+            </p>
+
+            <div class="row">
+                <div class="col-lg-6 mb-4">
+                    <div class="commitment-card p-4 h-100 card-gold">
+                        <div class="d-flex align-items-start">
+                            <div class="commitment-icon me-4">
+                                <i class="fas fa-check-circle gold-accent"></i>
+                            </div>
+                            <div>
+                                <h4 class="gold-accent mb-3">Kepuasan Klien Utama</h4>
+                                <p class="text-light mb-0">
+                                    Prioritas kami adalah memastikan klien merasa puas dan acara berjalan
+                                    sesuai bahkan melebihi ekspektasi.
+                                </p>
                             </div>
                         </div>
                     </div>
                 </div>
 
-                <!-- DIVERSE NETWORKING -->
                 <div class="col-lg-6 mb-4">
-                    <div class="service-card p-4 h-100 card-gold">
-                        <div class="d-flex align-items-center mb-3">
-                            <div class="service-icon me-3">
-                                <i class="fas fa-network-wired"></i>
+                    <div class="commitment-card p-4 h-100 card-gold">
+                        <div class="d-flex align-items-start">
+                            <div class="commitment-icon me-4">
+                                <i class="fas fa-check-circle gold-accent"></i>
                             </div>
-                            <h1 class="value-title mb-0 gold-accent">JARINGAN YANG BERAGAM</h1>
+                            <div>
+                                <h4 class="gold-accent mb-3">Perhatian pada Detail</h4>
+                                <p class="text-light mb-0">
+                                    Tidak ada detail yang terlalu kecil. Semua elemen acara diperhatikan
+                                    dengan ketelitian tinggi.
+                                </p>
+                            </div>
                         </div>
-                        <p style="font-size: 1.1rem; line-height: 1.8; color: #e0e0e0;">
-                            Bintang Kreasi Multivision menjaga <strong class="gold-accent">jaringan strategis yang kuat</strong> dengan 
-                            berbagai organisasi terkemuka, termasuk Kementerian Pariwisata Indonesia, 
-                            Asosiasi Industri Acara, serta vendor dan talenta terbaik di industri.
-                        </p>
-                        
-                        <div class="mt-4">
-                            <h4 class="fw-bold gold-accent">Partner Strategis:</h4>
-                            <div class="d-flex flex-wrap gap-2 mt-2">
-                                <span class="badge gold-bg gold-border p-2 gold-accent">Kemenparekraf</span>
-                                <span class="badge gold-bg gold-border p-2 gold-accent">IEIA</span>
-                                <span class="badge gold-bg gold-border p-2 gold-accent">APEI</span>
-                                <span class="badge gold-bg gold-border p-2 gold-accent">Hotel Bintang 5</span>
+                    </div>
+                </div>
+
+                <div class="col-lg-6 mb-4">
+                    <div class="commitment-card p-4 h-100 card-gold">
+                        <div class="d-flex align-items-start">
+                            <div class="commitment-icon me-4">
+                                <i class="fas fa-check-circle gold-accent"></i>
+                            </div>
+                            <div>
+                                <h4 class="gold-accent mb-3">Komunikasi Terbuka</h4>
+                                <p class="text-light mb-0">
+                                    Kami menjaga komunikasi yang transparan dan responsif selama
+                                    proses persiapan hingga pelaksanaan acara.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-6 mb-4">
+                    <div class="commitment-card p-4 h-100 card-gold">
+                        <div class="d-flex align-items-start">
+                            <div class="commitment-icon me-4">
+                                <i class="fas fa-check-circle gold-accent"></i>
+                            </div>
+                            <div>
+                                <h4 class="gold-accent mb-3">Solusi Kreatif</h4>
+                                <p class="text-light mb-0">
+                                    Menawarkan solusi inovatif untuk setiap tantangan dan memberikan
+                                    nilai tambah dalam setiap acara.
+                                </p>
                             </div>
                         </div>
                     </div>
@@ -269,85 +251,213 @@
     <!-- Process Section -->
     <section class="section-light">
         <div class="container">
-            <div class="text-center mb-5">
-                <h1 class="section-title">PROSES KERJA KAMI</h1>
-                <p class="lead" style="color: #e0e0e0;">Metode terstruktur untuk memastikan kesuksesan acara Anda</p>
-            </div>
-            
-            <div class="row">
-                <div class="col-lg-3 col-md-6 mb-4">
-                    <div class="text-center">
-                        <div class="highlight-percentage mb-3 mx-auto" style="width: 100px; height: 100px; display: flex; align-items: center; justify-content: center;">
-                            <h3 class="mb-0">1</h3>
-                        </div>
-                        <h4 class="gold-accent">Konsultasi</h4>
-                        <p class="text-light">Memahami kebutuhan dan tujuan acara Anda secara mendalam</p>
-                    </div>
-                </div>
-                <div class="col-lg-3 col-md-6 mb-4">
-                    <div class="text-center">
-                        <div class="highlight-percentage mb-3 mx-auto" style="width: 100px; height: 100px; display: flex; align-items: center; justify-content: center;">
-                            <h3 class="mb-0">2</h3>
-                        </div>
-                        <h4 class="gold-accent">Perencanaan</h4>
-                        <p class="text-light">Menyusun strategi dan konsep yang sesuai dengan visi Anda</p>
-                    </div>
-                </div>
-                <div class="col-lg-3 col-md-6 mb-4">
-                    <div class="text-center">
-                        <div class="highlight-percentage mb-3 mx-auto" style="width: 100px; height: 100px; display: flex; align-items: center; justify-content: center;">
-                            <h3 class="mb-0">3</h3>
-                        </div>
-                        <h4 class="gold-accent">Eksekusi</h4>
-                        <p class="text-light">Implementasi dengan presisi dan perhatian terhadap detail</p>
-                    </div>
-                </div>
-                <div class="col-lg-3 col-md-6 mb-4">
-                    <div class="text-center">
-                        <div class="highlight-percentage mb-3 mx-auto" style="width: 100px; height: 100px; display: flex; align-items: center; justify-content: center;">
-                            <h3 class="mb-0">4</h3>
-                        </div>
-                        <h4 class="gold-accent">Evaluasi</h4>
-                        <p class="text-light">Review hasil dan umpan balik untuk perbaikan berkelanjutan</p>
-                    </div>
-                </div>
-            </div>
+            <h2 class="section-title text-center">Proses Kerja Kami</h2>
+            <p class="text-center lead mb-5" style="color: #e0e0e0;">
+                Langkah-langkah sistematis untuk memastikan kesuksesan acara Anda
+            </p>
 
-            <!-- Timeline Process -->
-            <div class="mt-5 pt-5">
-                <div class="position-relative">
-                    <!-- Timeline Line -->
-                    <div class="position-absolute top-50 start-0 end-0" style="height: 3px; background: var(--gradient-gold); transform: translateY(-50%); z-index: 1;"></div>
-                    
-                    <div class="row position-relative" style="z-index: 2;">
-                        <div class="col-lg-3 col-md-6 text-center">
-                            <div class="bg-dark p-3 rounded gold-border mx-auto" style="width: 120px; height: 120px; display: flex; align-items: center; justify-content: center;">
-                                <h4 class="gold-accent mb-0">Discover</h4>
-                            </div>
-                            <p class="mt-3 gold-accent fw-bold">Phase 1</p>
-                        </div>
-                        <div class="col-lg-3 col-md-6 text-center">
-                            <div class="bg-dark p-3 rounded gold-border mx-auto" style="width: 120px; height: 120px; display: flex; align-items: center; justify-content: center;">
-                                <h4 class="gold-accent mb-0">Design</h4>
-                            </div>
-                            <p class="mt-3 gold-accent fw-bold">Phase 2</p>
-                        </div>
-                        <div class="col-lg-3 col-md-6 text-center">
-                            <div class="bg-dark p-3 rounded gold-border mx-auto" style="width: 120px; height: 120px; display: flex; align-items: center; justify-content: center;">
-                                <h4 class="gold-accent mb-0">Deliver</h4>
-                            </div>
-                            <p class="mt-3 gold-accent fw-bold">Phase 3</p>
-                        </div>
-                        <div class="col-lg-3 col-md-6 text-center">
-                            <div class="bg-dark p-3 rounded gold-border mx-auto" style="width: 120px; height: 120px; display: flex; align-items: center; justify-content: center;">
-                                <h4 class="gold-accent mb-0">Delight</h4>
-                            </div>
-                            <p class="mt-3 gold-accent fw-bold">Phase 4</p>
-                        </div>
+            <div class="process-steps">
+                <div class="process-step">
+                    <div class="step-number gold-accent">1</div>
+                    <div class="step-content">
+                        <h4 class="gold-accent mb-3">Konsultasi & Perencanaan</h4>
+                        <p class="text-light">
+                            Kami mendengarkan kebutuhan, tujuan, dan visi Anda untuk acara yang akan diselenggarakan.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="process-step">
+                    <div class="step-number gold-accent">2</div>
+                    <div class="step-content">
+                        <h4 class="gold-accent mb-3">Konsep & Proposal</h4>
+                        <p class="text-light">
+                            Menyusun konsep kreatif dan proposal detail termasuk anggaran dan timeline.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="process-step">
+                    <div class="step-number gold-accent">3</div>
+                    <div class="step-content">
+                        <h4 class="gold-accent mb-3">Persiapan & Koordinasi</h4>
+                        <p class="text-light">
+                            Melakukan semua persiapan teknis, koordinasi vendor, dan briefing tim.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="process-step">
+                    <div class="step-number gold-accent">4</div>
+                    <div class="step-content">
+                        <h4 class="gold-accent mb-3">Eksekusi Acara</h4>
+                        <p class="text-light">
+                            Menjalankan acara dengan pengawasan ketat untuk memastikan semua berjalan sesuai rencana.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="process-step">
+                    <div class="step-number gold-accent">5</div>
+                    <div class="step-content">
+                        <h4 class="gold-accent mb-3">Evaluasi & Tindak Lanjut</h4>
+                        <p class="text-light">
+                            Melakukan evaluasi pasca acara dan tindak lanjut untuk perbaikan di masa depan.
+                        </p>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
+    <style>
+        /* Hero Subtitle Styling untuk teks yang lebih panjang */
+        .hero-subtitle {
+            font-size: 1.2rem;
+            font-weight: 400;
+            line-height: 1.7;
+            max-width: 900px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .hero-section {
+            background: var(--gradient-hero), url('{{ asset('image/epson/epson17.jpg') }}');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+
+        /* Reason Cards Styling */
+        .reason-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border-radius: 12px;
+        }
+
+        .reason-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(212, 175, 55, 0.2);
+        }
+
+        .reason-icon {
+            font-size: 3rem;
+            color: #d4af37;
+        }
+
+        /* Value Cards Styling */
+        .value-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border-radius: 12px;
+        }
+
+        .value-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(212, 175, 55, 0.15);
+        }
+
+        .value-icon {
+            font-size: 2.5rem;
+            color: #d4af37;
+        }
+
+        /* Commitment Cards Styling */
+        .commitment-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border-radius: 12px;
+        }
+
+        .commitment-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(212, 175, 55, 0.1);
+        }
+
+        .commitment-icon {
+            font-size: 1.8rem;
+            margin-top: 0.2rem;
+        }
+
+        /* Process Steps Styling */
+        .process-steps {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .process-step {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 3rem;
+            position: relative;
+        }
+
+        .process-step:not(:last-child):after {
+            content: '';
+            position: absolute;
+            left: 25px;
+            top: 60px;
+            bottom: -3rem;
+            width: 2px;
+            background: linear-gradient(to bottom, #d4af37, transparent);
+        }
+
+        .step-number {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            font-weight: bold;
+            background: rgba(212, 175, 55, 0.1);
+            border: 2px solid #d4af37;
+            margin-right: 2rem;
+            flex-shrink: 0;
+        }
+
+        .step-content {
+            flex: 1;
+        }
+
+        /* Responsive Adjustments */
+        @media (max-width: 768px) {
+            .hero-subtitle {
+                font-size: 1.1rem;
+                padding: 0 1rem;
+            }
+
+            .process-step {
+                flex-direction: column;
+                text-align: center;
+                margin-bottom: 2rem;
+            }
+
+            .process-step:not(:last-child):after {
+                display: none;
+            }
+
+            .step-number {
+                margin-right: 0;
+                margin-bottom: 1rem;
+            }
+
+            .reason-icon {
+                font-size: 2.5rem;
+            }
+
+            .value-icon {
+                font-size: 2rem;
+            }
+
+            .commitment-icon {
+                font-size: 1.5rem;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .hero-subtitle {
+                font-size: 1rem;
+                line-height: 1.6;
+            }
+        }
+    </style>
 @endsection
